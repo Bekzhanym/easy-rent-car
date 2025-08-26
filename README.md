@@ -9,7 +9,7 @@
 
 | Login | Cars List | Car Details |
 |-------|-----------|-------------|
-| ![Login](./screenshots/Login.png) | ![List](./screenshots/Page.png) | ![Detail](./screenshots/View.png) |
+| ![Login](./figma/Login.png) | ![List](./figma/Page.png) | ![Detail](./figma/View.png) |
 
 ---
 
