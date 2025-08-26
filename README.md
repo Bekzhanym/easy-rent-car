@@ -38,4 +38,4 @@
 1. Установите [Flutter SDK](https://docs.flutter.dev/get-started/install)  
 2. Клонируйте проект:
    ```bash
-   git clone https://github.com/username/easy_rent_car.git
+   git clone https://github.com/bekzhanym/easy_rent_car.git
